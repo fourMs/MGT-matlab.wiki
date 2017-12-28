@@ -1,8 +1,7 @@
-Welcome to the MGT wiki!
+Musical Gestures Toolbox is a Matlab toolbox which contains functions for the analysis and visualization of video, mocap, and audio data. Musical Gestures Toolbox integrates Mocap tool box and Mirtoolbox which aim for the analysis the motion capture data and audio or music input data respectively. So before using Musical Gestures Toolbox, make sure Mocap tool box and MIRtoolbox are correctly installed. Mocap tool box is available
+on the website(www.jyu.ﬁ/music/coe/materials/mocaptoolbox). The URL of MIRtoolbox website is (www.jyu.ﬁ/music/coe/materials/mirtoolbox). The steps of installation are the same as MGT above. To use all the functions in the MGT, Signal Processing Toolbox and Image Processing Toolbox are needed as well. The Musical Gestures Toolbox comes with no warranty. It is free software.
 
 # Basics
-
-Matlab Environment
 
 Musical Gestures Toolbox(MGT) requires Matlab 2015a environment or more recent. Matlab software is available on the website(www.mathworks.com). To install MGT is quite simple. Just add MGT in the Matlab path:
 
@@ -13,17 +12,9 @@ Musical Gestures Toolbox(MGT) requires Matlab 2015a environment or more recent. 
 - In the ﬁle browser,select the folder you downloaded and unzipped and click Open.Then click Save button. The addresses of the folder are added.
 
 
-# Introduction
-
-Musical Gestures Toolbox is a Matlab toolbox which contains functions for the analysis and visualization of video, mocap, and audio data. Musical Gestures Toolbox integrates Mocap tool box and Mirtoolbox which aim for the analysis the motion capture data and audio or music input data respectively. So before using Musical Gestures Toolbox, make sure Mocap tool box and MIRtoolbox are correctly installed. Mocap tool box is available
-on the website(www.jyu.ﬁ/music/coe/materials/mocaptoolbox). The URL of MIRtoolbox website is (www.jyu.ﬁ/music/coe/materials/mirtoolbox). The steps of installation are the same as MGT above. To use all the functions in the MGT, Signal Processing Toolbox and Image Processing Toolbox are needed as well. The Musical Gestures Toolbox comes with no warranty. It is free software.
-
-# GENERAL
-
 ## Functions
 
-The Musical Gestures Toolbox contains a set of functions for the analysis and visualization
-of video, audio, and mocap data. There are four categories of functions:
+The Musical Gestures Toolbox contains a set of functions for the analysis and visualization of video, audio, and mocap data. There are four categories of functions:
 
 - Data input and edit functions
 - Data preprocessing functions
