@@ -1,14 +1,27 @@
-Musical Gestures Toolbox is a Matlab toolbox which contains functions for the analysis and visualization of video, mocap, and audio data. Musical Gestures Toolbox integrates Mocap tool box and Mirtoolbox which aim for the analysis the motion capture data and audio or music input data respectively. So before using Musical Gestures Toolbox, make sure the [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox) and [MIRToolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mirtoolbox) are correctly installed. The steps of installation are the same as MGT above. To use all the functions in the MGT, the Mathworks Signal Processing Toolbox and Image Processing Toolbox are needed as well. The Musical Gestures Toolbox comes with no warranty. It is free software.
+[Musical Gestures Toolbox for Matlab](https://github.com/fourMs/MGT) is a collection of high-level modules targeted at researchers working with video recordings. It includes visualization techniques such as motion videos, motion history images, and motiongrams; techniques that in  different ways allow for looking at video recordings from different temporal and spatial perspectives. It also includes some basic computer vision analysis, such as extracting quantity and centroid of motion, and using such features in analysis.
 
-# Basics
+The toolbox was originally developed for the analysis of music-related body motion (musicians, dancers and perceivers), but is equally useful for other disciplines working with video recordings of humans, such as linguistics, pedagogics, psychology, and medicine.
 
-Musical Gestures Toolbox(MGT) requires Matlab 2015a environment or more recent. Matlab software is available on the website(www.mathworks.com). To install MGT is quite simple. Just add MGT in the Matlab path:
+## Download
 
-- In Matlab 2015a or more recent,on the Home tab, in the Environment section, click Set Path.
+You can clone the repository or download the latest version from the [repository](https://github.com/fourMs/MGT).
 
-- In the new Set Path window,click on the second button Add with Subfolders.
+## Install
 
-- In the ﬁle browser,select the folder you downloaded and unzipped and click Open.Then click Save button. The addresses of the folder are added.
+1. Unzip the files and place them wherever you like on the drive.
+2. Add the folder to your Matlab path (see below).
+3. Optional: If you want to work with audio and motion capture data functions, you will also need to install the [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox) and [MIRToolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mirtoolbox). The steps of installation are the same as MGT above.
+4. Optional 2: For the optical flow function work you will need to have installed the Mathworks Signal Processing Toolbox and Image Processing Toolbox.
+
+## Add toolbox to path
+
+To add the toolbox(es) to the Matlab path:
+
+- In Matlab 2015a or more recent: on the Home tab, in the Environment section, click "Set Path".
+
+- In the new "Set Path" window,click on the second button "Add with Subfolders".
+
+- In the ﬁle browser, select the folder you downloaded and unzipped and click "Open".Then click the "Save" button.
 
 
 ## Functions
@@ -20,21 +33,4 @@ The Musical Gestures Toolbox contains a set of functions for the analysis and vi
 - Visualization functions
 - Middle and higher level feature extraction functions
 
-
-## Data Structures
-
-The Musical Gestures Toolbox uses only one `struct` data structure. This structure contains three fields: video, audio, and mocap, which corresponds to these three types of data, respectively. An MGT data structure is created with the function:
-
-    mg=mginitstruct;
-
-This produces a structure `mg` with three fields. The video field (mg.video) contains data and general parameters of the video file:
-
-- .obj: stores each frame of the video
-- .gram: after running the function `mgmotion`, motiongram data are written to `.gram.x` and `.gram.y`.
-- .qom: quantity of motion of each frame
-- .com: centroid of motion of each frame
-- .nframe: the number of frames in the video file. The framerate of the video is stored in the field framerate. This is most often 25 or 30 frames per second. Duration field is for length of the video. The framerate of video is stored in the ﬁeld framerate. Usually, it is 30 frames per second. Duration ﬁeld is for length of the video. 
-- .method: the toolbox uses two general methods to estimate the motion: either based on frame differencing ('Diff') or optical flow ('OpticalFlow').
-
-The data structures for mocap and audio are copied from the [MoCap](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mocaptoolbox)
-and [MIR](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox) toolboxes.
+Look at the examples to get an idea about how to use the toolbox. 
