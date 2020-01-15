@@ -1,5 +1,3 @@
-## Data Structures
-
 The Musical Gestures Toolbox uses only one `struct` data structure. This structure contains three fields: video, audio, and mocap, which corresponds to these three types of data, respectively. An MGT data structure is created with the function:
 
     mg=mginitstruct;

@@ -1,6 +1,3 @@
-# Preprocessing videos
-
-
 ## Working with structures
 
 For the more advanced examples we will change from working directly on video files to handling a matlab *structure* containing a pointer to the file.

@@ -72,13 +72,13 @@ The two other settings above refer to the type of motion analysis we are doing (
 
 Please note that every time you run the mgmotion function on the same file, it will overwrite the output from the previous run. So if you want to keep differently filtered versions, you need to rename them. It may also be beneficial to copy the output files into a separate folder in which you specify the different settings you used.
 
-> ## Getting help
-> You can always ask Matlab for help with any command, for example like this:
->
->     help mgmotion
->
-> which will tell you about the different options and settings.
-{: .callout}
+## Getting help
+
+You can always ask Matlab for help with any command, for example like this:
+
+     help mgmotion
+
+which will tell you about the different options and settings.
 
 
 ## Motiongrams

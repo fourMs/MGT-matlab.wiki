@@ -1,5 +1,3 @@
-# Video, Audio, Mocap
-
 This example is showing how it is possible to use MGT for the combined analysis of visualization of video data together with video and audio. As opposed to the previous example, this requires the use of the MGT data structure for handling synchronization of the data streams.
 
 

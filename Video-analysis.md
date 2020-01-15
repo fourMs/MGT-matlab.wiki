@@ -5,16 +5,16 @@ For researchers interested in studying humans and human motion, a regular video 
 One of the positive things about video analysis is that it opens for a broad range of analysis techniques, from purely qualitative methods to purely quantitative. For example, having a video recording that can be played back multiple times, and at various speeds, is very useful for visual inspection. And, as we shall see later, even a regular video recording can be used to extract meaningful quantitative motion data. Furthermore, it is also common to use video recordings as a reference when recording motion with sensor-based motion tracking technologies. In such cases, the video recording can be used to help the qualitative interpretation of numerical results.
 
 
-> ## What is a video file?
->
-> Let us start by understanding more about what a video file contains. Find a video file on your computer, for example the file *dance.avi* from the example folder. On most systems (Linux, Mac, Windows) you should be able to see some basic information about the video content by selecting something like "properties" from the file inspector.
->
-> - What are the dimensions?
-> - What is the framerate?
-> - What type of compression is used?
->
-> The important thing to understand here, is that a digital video file can be seen as a series of still images. This opens for doing various types of mathematical operations on the file.
-{: .challenge}
+## What is a video file?
+
+Let us start by understanding more about what a video file contains. Find a video file on your computer, for example the file *dance.avi* from the example folder. On most systems (Linux, Mac, Windows) you should be able to see some basic information about the video content by selecting something like "properties" from the file inspector.
+
+- What are the dimensions?
+- What is the framerate?
+- What type of compression is used?
+
+The important thing to understand here, is that a digital video file can be seen as a series of still images. This opens for doing various types of mathematical operations on the file.
+
 
 This is a typical file dialog with information about a file:
 
