@@ -1,5 +1,3 @@
-# Advanced functions
-
 The MGT contains several more advanced analysis features, some with limited documentation, and several that are still in development. We will here look at some of them.
 
 
