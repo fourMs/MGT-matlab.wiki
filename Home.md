@@ -13,6 +13,15 @@ You can clone the repository or download the latest version from the [repository
 3. Optional: If you want to work with audio and motion capture data functions, you will also need to install the [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox) and [MIRToolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mirtoolbox). The steps of installation are the same as MGT above.
 4. Optional 2: For the optical flow function work you will need to have installed the Mathworks Signal Processing Toolbox and Image Processing Toolbox.
 
+
+### Linux
+
+On Linux (at least Ubuntu), you need to have the latest [installed](https://se.mathworks.com/matlabcentral/answers/265545-using-videoreader-on-mp4-files-on-linux-using-matlab2015a) gstreamer plugins to have Matlab read MP4-files. This can be done with:
+
+    sudo apt install ubuntu-restricted-extras
+    sudo apt install gstreamer1.0*
+
+
 ## Add toolbox to path
 
 To add the toolbox(es) to the Matlab path:
@@ -33,4 +42,8 @@ The Musical Gestures Toolbox contains a set of functions for the analysis and vi
 - Visualization functions
 - Middle and higher level feature extraction functions
 
-Look at the examples to get an idea about how to use the toolbox. 
+Look at the examples to get an idea about how to use the toolbox.
+
+## Problems
+
+These are some of the known issues. Please help improve the toolbox by adding bugs and feature requests in the [issues](https://github.com/fourMs/MGT-matlab/issues) section. 
