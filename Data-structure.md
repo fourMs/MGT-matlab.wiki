@@ -13,3 +13,16 @@ This produces a structure `mg` with three fields. The video field (mg.video) con
 
 The data structures for mocap and audio are copied from the [MoCap](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mocaptoolbox)
 and [MIR](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox) toolboxes.
+
+## Using structures to create new filenames
+
+One of the useful things of using structures, is that you can also find information about the file names and types inside of the structures. This makes it possible to pass on this information in different ways, for example: 
+
+`mgOut = mgmotion(mg);
+outputFileType = mgOut.output.type; %will show motion
+outputFileAddress = mgOut.output.motion.filename;
+
+mgOut = mgmotion(mg, 'OpticalFlow');
+outputFileType = mgOut.output.type; %will show opticalFlow
+outputFileAddress = mgOut.output.opticalFlow.filename
+`
