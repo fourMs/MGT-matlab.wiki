@@ -18,11 +18,10 @@ and [MIR](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mi
 
 One of the useful things of using structures, is that you can also find information about the file names and types inside of the structures. This makes it possible to pass on this information in different ways, for example: 
 
-`mgOut = mgmotion(mg);
-outputFileType = mgOut.output.type; %will show motion
-outputFileAddress = mgOut.output.motion.filename;
+    mgOut = mgmotion(mg);
+    outputFileType = mgOut.output.type; %will show motion
+    outputFileAddress = mgOut.output.motion.filename;
 
-mgOut = mgmotion(mg, 'OpticalFlow');
-outputFileType = mgOut.output.type; %will show opticalFlow
-outputFileAddress = mgOut.output.opticalFlow.filename
-`
+    mgOut = mgmotion(mg, 'OpticalFlow');
+    outputFileType = mgOut.output.type; %will show opticalFlow
+    outputFileAddress = mgOut.output.opticalFlow.filename
