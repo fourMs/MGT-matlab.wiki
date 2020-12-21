@@ -1,6 +1,5 @@
 Before we get started with MGT, we will familiarize ourselves just a little bit in Matlab.
 
-
 ## Your first Matlab scripting
 
 Matlab is a scripting language, in which you type a message in the command window and press <kbd>Return</kbd>. Try to type in the following lines:
@@ -61,7 +60,7 @@ If you ever get stuck in Matlab, you can press <kbd>Ctrl</kbd>+<kbd>C</kbd> to i
 
 ## Toolboxes
 
-One of the strenghts of Matlab is that there are lots of toolboxes available. The MGT is one such toolbox, and it builds on some other toolboxes: [matlabPyrTools](https://github.com/LabForComputationalVision/matlabPyrTools/archive/master.zip), [MoCap Toolbox](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mocaptoolbox) and [MIRtoolbox](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox). For these toolboxes to work properly, we need to add them to the *path* of Matlab. That is a location for extra stuff that we want to add. This should typically be a folder in your home folder.
+One of the strengths of Matlab is that there are lots of toolboxes available. The MGT is one such toolbox, and it builds on some other toolboxes: [matlabPyrTools](https://github.com/LabForComputationalVision/matlabPyrTools/archive/master.zip), [MoCap Toolbox](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mocaptoolbox) and [MIRtoolbox](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox). For these toolboxes to work properly, we need to add them to the *path* of Matlab. That is a location for extra stuff that we want to add. This should typically be a folder in your home folder.
 
 ## Adding path
 
