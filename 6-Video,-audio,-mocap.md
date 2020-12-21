@@ -9,7 +9,7 @@ We start by reading in three files from the same recording session: video (.mp4)
 
 This leads to the structure *mg* containing the following information:
 
-![An MG structure in Matlab](../fig/mg-structure_250.png)
+![An MG structure in Matlab](fig/mg-structure_250.png)
 
 These are three very different types of files, and they, therefore, have to be treated differently inside of Matlab. The aim is that MGT takes care of most of these differences to work on the MGT structure directly.
 
@@ -40,7 +40,7 @@ Next, we can investigate the audio recording. mgwaveplot plots the waveform of a
 
 ## Periodicity
 
-Next, the periodicity can be investigated from the quantity of motion: 
+Next, the periodicity can be investigated from the quantity of motion:
 
     [per,ac,eac,lag] = mgautocor(mgsegmo,'video');
 
