@@ -8,7 +8,7 @@ This produces a structure `mg` with three fields. The video field (mg.video) con
 - .gram: after running the function `mgmotion`, motiongram data are written to `.gram.x` and `.gram.y`.
 - .qom: quantity of motion of each frame
 - .com: centroid of motion of each frame
-- .nframe: the number of frames in the video file. The framerate of the video is stored in the field framerate. This is most often 25 or 30 frames per second. Duration field is for length of the video. The framerate of video is stored in the ﬁeld framerate. Usually, it is 30 frames per second. Duration ﬁeld is for length of the video.
+- .nframe: the number of frames in the video file. The framerate of the video is stored in the field framerate. This is most often 25 or 30 frames per second. Duration field is for the length of the video. The framerate of the video is stored in the ﬁeld framerate. Usually, it is 30 frames per second. Duration ﬁeld is for the length of the video.
 - .method: the toolbox uses two general methods to estimate the motion: either based on frame differencing ('Diff') or optical flow ('OpticalFlow').
 
 The data structures for mocap and audio are copied from the [MoCap](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mocaptoolbox)
