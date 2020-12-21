@@ -1,4 +1,4 @@
-This example is showing how it is possible to use MGT for the combined analysis of visualization of video data together with video and audio. As opposed to the previous example, this requires the use of the MGT data structure for handling synchronization of the data streams.
+This example shows how it is possible to use MGT for the combined analysis of visualization of video data and video and audio. As opposed to the previous example, this requires using the MGT data structure for handling synchronization of the data streams.
 
 
 ## Reading in multiple data files
@@ -7,11 +7,11 @@ We start by reading in three files from the same recording session: video (.mp4)
 
     mg = mgread('pianist.avi','pianist.wav','pianist.tsv');
 
-This leads to the structure *mg* containting the following information:
+This leads to the structure *mg* containing the following information:
 
 ![An MG structure in Matlab](../fig/mg-structure_250.png)
 
-These are three very different types of files, and they therefore have to be treated differently inside of Matlab. The aim is that MGT should take care of most of these differences, so that you can work on the MGT structure directly.
+These are three very different types of files, and they, therefore, have to be treated differently inside of Matlab. The aim is that MGT takes care of most of these differences to work on the MGT structure directly.
 
 
 ## Trimming the structure
@@ -20,7 +20,7 @@ The benefit of using an MGT structure is that it will handle the trimming of all
 
     mgseg = mgreadsegment(mg,10,30);
 
-Here *mgseg* is a new (and complete) structure that can be used for further processing.
+Here *mgseg* is a new (and complete) structure used for further processing.
 
     mgsegmo = mgmotion(mgseg,'Diff','Regular',0.1);
 
@@ -32,7 +32,7 @@ The function mgvideoplot plots the horizontal and vertical motiongram combined w
     mgvideoplot(mgsegmo);
 
 
-Next, we can investigate the audio recording. mgwaveplot plots the waveform of audio, root mean square, and their spectrum.
+Next, we can investigate the audio recording. mgwaveplot plots the waveform of audio, root mean square and their spectrum.
 
     mgwaveplot(mgsegmo);
 
@@ -40,8 +40,7 @@ Next, we can investigate the audio recording. mgwaveplot plots the waveform of a
 
 ## Periodicity
 
-Next,the periodicity of movement might be investigated from the quantity of motion. Let's
-have a look at it.
+Next, the periodicity can be investigated from the quantity of motion: 
 
     [per,ac,eac,lag] = mgautocor(mgsegmo,'video');
 
@@ -56,8 +55,7 @@ The enhanced autocorrelation function for the same data looks like this:
 
 ## Statistics
 
-If we want to look at some features of motion image, function mgstatistics can generate
-first order and second order features.
+If we want to look at some features of the motion image, function mgstatistics can generate first-order and second-order features:
 
     features1 = mgstatistics(mgsegmo,'Video','FirstOrder');
     features2 = mgstatistics(mgsegmo,'Video','SecondOrder');
