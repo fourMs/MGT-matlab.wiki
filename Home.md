@@ -1,5 +1,7 @@
 [Musical Gestures Toolbox for Matlab](https://github.com/fourMs/MGT) is a collection of high-level modules targeted at researchers working with video recordings. It includes visualization techniques such as motion videos, motion history images, and motiongrams; techniques that in different ways, allow for looking at video recordings from different temporal and spatial perspectives. It also includes basic computer vision analysis, such as extracting quantity and centroid of motion and using such features in analysis.
 
+![MGT for Matlab](fig/mgt-matlab-promo-crop.png)
+
 The toolbox was originally developed to analyse music-related body motion (musicians, dancers and perceivers), but is equally useful for other disciplines working with video recordings of humans, such as linguistics, pedagogics, psychology, and medicine.
 
 ## Download
@@ -46,4 +48,4 @@ Look at the examples to get an idea about how to use the toolbox.
 
 ## Problems
 
-These are some of the known issues. Please help improve the toolbox by adding bugs and feature requests in the [issues](https://github.com/fourMs/MGT-matlab/issues) section. 
+These are some of the known issues. Please help improve the toolbox by adding bugs and feature requests in the [issues](https://github.com/fourMs/MGT-matlab/issues) section.
