@@ -6,7 +6,9 @@ This example shows how you can read video, audio, mocap ﬁles into Matlab and h
 
 A musical gestures data structure is imported into Matlab workspace. It shows three substructs, video, audio, mocap, respectively. The video recordings are the pianist who is playing the piano. The length of the video is around 97.5seconds. Let’s further look at the
 
-Figure 1: musical gestures structure
+
+![Figure 1: musical gestures structure](fig/figure1.png)
+*Figure 1: musical gestures structure*
 
 video substruct: Next, we can extract the segment from the structure. For instance:
 
@@ -17,7 +19,8 @@ This operation will extract the length of 20 seconds from 10 seconds to 30 secon
     mgseg = mgmap(mgseg,’Both’);
 
 
-## Figure 2: video substruct
+![Figure 2: video substruct](fig/figure2.png)
+*Figure 2: video substruct*
 
 Alternatively, all operations above can be done by one step. The function mgreadsegment does it.
 
@@ -34,7 +37,8 @@ Now, each video frame has been reduced to half. And, the sampled video ’sample
 
 
 
-Figure 3: cropped video
+![Figure 3: cropped video](fig/figure3.png)
+*Figure 3: cropped video*
 
     mgsammo = mgmotion(mgsam,’Diff ’);
     mgsegmo = mgmotion(mgseg,’Diff ’);
@@ -52,24 +56,29 @@ The period is 0.198 seconds. The ﬁrst maximum at nonzero lag is 0.198 seconds;
     mgvideoplot(mgsegmo);
 
 
-Figure 4: quantity of motion and centroid of motion from 10s to 30s
+![Figure 4: quantity of motion and centroid of motion from 10s to 30s](fig/figure4.png)
+*Figure 4: quantity of motion and centroid of motion from 10s to 30s*
 
-Figure 5: the period estimation of movement
+![Figure 5: the period estimation of movement](fig/figure5.png)
+*Figure 5: the period estimation of movement*
+
 
 To look at motion more clearly, the vertical motiongram is transposed, and the *imagesc* function plots the motiongrams after some noise removal. It can be showed that the player repeats a similar action from the horizontal motiongram, which corresponds to the quantity of motion. From the vertical motiongram, it is apparent to note there is only hand playing the piano from 19 seconds to 23 seconds. This explains why most centroid of motion locates on the right side.
 
 
+![Figure 6: motiongram and mocap gram over time](fig/figure6.png)
+*Figure 6: motiongram and mocap gram over time*
 
-Figure 6: motiongram and mocap gram over time
-
-Figure 7: Horizontal and vertical motiongram, the vertical motiongram is transposed.
+![Figure 7: Horizontal and vertical motiongram, the vertical motiongram is transposed.](fig/figure7.png)
+*Figure 7: Horizontal and vertical motiongram, the vertical motiongram is transposed.*
 
 
 Next, let’s continue to investigate the audio recording. mgwaveplot plots the waveform of audio, root mean square and their spectrum.
 
     mgwaveplot(mgsegmo);
 
-Figure 8: waveform, RMS and their spectrum
+![Figure 8: waveform, RMS and their spectrum](fig/figure8.png)
+*Figure 8: waveform, RMS and their spectrum*
 
 We may hope that the spectrum of the quantity of motion also gives us some useful information. Here we can compare it with the spectrum of the RMS. Look at the spectrum of QoM; the fundamental frequency is given by 5Hz, which is 0.2 seconds. This value is the same as the period estimated by the mgautocor function.
 
@@ -79,13 +88,14 @@ If we want to look at some motion image features, function mgstatistics can gene
     features2 = mgstatistics(mgsegmo,’Video’,’SecondOrder’);
 
 
+![Figure 9: Spectrum of QoM and RMS.](fig/figure9.png)
+*Figure 9: Spectrum of QoM and RMS.*
 
+![Figure 10: The ﬁrst order feature space](fig/figure10.png)
+*Figure 10: The ﬁrst order feature space*
 
-Figure 9: Spectrum of QoM and RMS.
-
-Figure 10: The ﬁrst order feature space
-
-Figure 11: The second-order feature space
+![Figure 11: The second-order feature space](fig/figure11.png)
+*Figure 11: The second-order feature space*
 
 
 ##    mgdemo2
@@ -108,7 +118,8 @@ The musical gestures data structure mgsam contains the same temporal segment of 
 
 The quantity of motion and centroid of motion are shown in the following ﬁgures.
 
-Figure 12: Qom and Com of dancing video
+![Figure 12: Qom and Com of dancing video](fig/figure12.png)
+*Figure 12: Qom and Com of dancing video*
 
 The periodicity is estimated by mgautocor based on the quantity of motion. The function waveplot shows the RMS, waveform, spectrogram and spectrum of RMS in one ﬁgure.
 
@@ -116,7 +127,8 @@ The periodicity is estimated by mgautocor based on the quantity of motion. The f
 
 
 
-Figure 13: motiongrams of dancing video
+![Figure 13: motiongrams of dancing video](fig/figure13.png)
+*Figure 13: motiongrams of dancing video*
 
     mgwaveplot(mgsammo);
 
@@ -127,9 +139,11 @@ It will be interesting to investigate the tempo of the sound and spectrum of the
 Next, we try to analysis the movements according to the mocap data set. The similarity between 9 persons is calculated by function mgsimilarity in MGT box. However, before computing, the mocap data should be preprocessed. Firstly, take the absolute difference between two successive frames as the way of computing motion image. Secondly, norm the dataset, this is done by function mcnorm in Mocap toolbox.
 
 
-Figure 14: Periodicity estimation of dancing
+![Figure 14: Periodicity estimation of dancing](fig/figure14.png)
+*Figure 14: Periodicity estimation of dancing*
 
-Figure 15: QoM and RMS
+![Figure 15: QoM and RMS](fig/figure15.png)
+*Figure 15: QoM and RMS*
 
     sm = mgsimilarity(mgsammo.mocap.data);
 
@@ -137,10 +151,14 @@ To analyse every person's movements, each person's periodicity of absolute diffe
 
 
 
-Figure 16: Plot of the waveform, RMS, and spectrogram of the audio file.
+![Figure 16: Plot of the waveform, RMS, and spectrogram of the audio file.](fig/figure16.png)
+*Figure 16: Plot of the waveform, RMS, and spectrogram of the audio file.*
 
-Figure 17: Similarity matrix of 9 persons.
+![Figure 17: Similarity matrix of 9 persons.](fig/figure17.png)
+*Figure 17: Similarity matrix of 9 persons.*
 
-Figure 18: Similarity matrix of the spectrum of 9 persons.
+![Figure 18: Similarity matrix of the spectrum of 9 persons.](fig/figure18.png)
+*Figure 18: Similarity matrix of the spectrum of 9 persons.*
 
-Figure 19: Periodicity of each person.
+![Figure 19: Periodicity of each person.](fig/figure19.png)
+*Figure 19: Periodicity of each person.*
