@@ -1,6 +1,6 @@
 ## Working with structures
 
-For the more advanced examples we will change from working directly on video files to handling a matlab *structure* containing a pointer to the file.
+We will change from working directly on video files to handling a Matlab *structure* containing a pointer to the file for the more advanced examples.
 
     mg = mgread('dance.avi');
 
@@ -13,12 +13,12 @@ If we only want to analyse a part of this recording, we may choose to extract a 
 
     mgseg = mgreadsegment(mg,10,30);
 
-Here *mgseg* is a new (and complete) structure that can be used for further processing.
+Here *mgseg* is a new (and complete) structure used for further processing.
 
 
 ## Cropping video
 
-To further save some computational time, and focus more particularly on a particular part of the video, we may also look only at the *region of interest* of the video. The *mgvideocrop* function will crop specified region on each frame. Start by using:
+To further save some computational time, and focus more particularly on a particular part of the video, we may also look only at the *region of interest*. The *mgvideocrop* function will crop specified region on each frame. Start by using:
 
     mgcrop = mgvideocrop(mg);
 
@@ -38,7 +38,7 @@ Analysing large, full-size video files can be very time-consuming. Therefore it 
 
     mgsam = mgvideosample(mg,[2,2],'samplevideo.avi');
 
-This reduces the framesize of the video with a factor of 2 in both rows and columns. It also writes the downsampled video to a new file 'samplevideo.avi'.
+This reduces the frame size of the video with a factor of 2 in both rows and columns. It also writes the downsampled video to a new file 'samplevideo.avi'.
 
 
 ## Run your analysis
